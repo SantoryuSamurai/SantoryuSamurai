@@ -5,8 +5,8 @@ import kebabCase from '@/lib/utils/kebabCase';
 import { allBlogs } from 'contentlayer/generated';
 
 export const metadata = {
-  title: 'Blog - Dale Larroder',
-  description: 'My Tags - Dale Larroder',
+  title: 'Blog - Tejal S',
+  description: 'My Tags - Tejal S',
 };
 
 export default async function Tag(props: { params: Promise<{ tag: string }> }) {

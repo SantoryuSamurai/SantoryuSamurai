@@ -5,8 +5,8 @@ import { sortedBlogPost } from '@/lib/utils/contentlayer';
 import { allBlogs } from 'contentlayer/generated';
 
 export const metadata = {
-  title: 'Blog - Dale Larroder',
-  description: 'My Blogs - Dale Larroder',
+  title: 'Blog - Tejal S',
+  description: 'My Blogs - Tejal S',
 };
 
 export default function Blog() {

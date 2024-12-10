@@ -1,20 +1,20 @@
 import siteMetadata from 'content/siteMetadata';
 import Link from 'next/link';
-import { Suspense } from 'react';
+// import { Suspense } from 'react';
 import { AiFillLinkedin } from 'react-icons/ai';
-import { FaGithub, FaSpotify, FaSteam } from 'react-icons/fa';
-import { FaXTwitter } from 'react-icons/fa6';
+import { FaGithub } from 'react-icons/fa';
+// import { FaXTwitter } from 'react-icons/fa6';
 import SectionContainer from './SectionContainer';
-import NowPlaying from './Spotify/NowPlaying';
+// import NowPlaying from './Spotify/NowPlaying';
 
 export default function Footer() {
   return (
     <SectionContainer>
       <footer>
         <div className="mb-0 flex flex-col justify-start space-y-1.5 space-x-0 py-10 text-gray-500 dark:text-gray-400">
-          <Suspense fallback="loading...">
+          {/* <Suspense fallback="loading...">
             <NowPlaying />
-          </Suspense>
+          </Suspense> */}
           <div className="flex flex-col items-center space-y-2 text-sm sm:flex-row sm:justify-between sm:text-base">
             <ul className="flex space-x-2">
               <li>{`© ${new Date().getFullYear()}`}</li>
@@ -39,7 +39,7 @@ export default function Footer() {
                   <FaGithub className="sm:text-lg" />
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a
                   href={siteMetadata.twitter}
                   target="_blank"
@@ -63,7 +63,7 @@ export default function Footer() {
                 <a href={siteMetadata.steam} target="_blank" rel="noreferrer" aria-label="steam">
                   <FaSteam className="sm:text-lg" />
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>

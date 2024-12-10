@@ -9,9 +9,9 @@ import ThemeProvider from '@/components/Providers/ThemeProvider';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Dale Larroder',
+  title: 'Tejal S',
   description: 'I build things for the web.',
-  metadataBase: new URL('https://dalelarroder.com'),
+  // metadataBase: new URL('https://dalelarroder.com'),
 };
 
 interface RootLayoutProps {

@@ -6,8 +6,8 @@ import { allBlogs } from 'contentlayer/generated';
 import { redirect } from 'next/navigation';
 
 export const metadata = {
-  title: 'Blog - Dale Larroder',
-  description: 'My Blogs - Dale Larroder',
+  title: 'Blog - Tejal S',
+  description: 'My Blogs - Tejal S',
 };
 
 export default async function BlogPage(props: { params: Promise<{ page: string }> }) {
