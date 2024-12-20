@@ -1,5 +1,3 @@
-'use client';
-
 import { useEffect, useCallback } from 'react';
 
 export const useScrambleEffect = () => {
@@ -53,32 +51,28 @@ export const useScrambleEffect = () => {
   useEffect(() => {
     const elements = document.querySelectorAll<HTMLElement>('.scramble-effect');
 
-    const handlers = new Map();
-
     elements.forEach((element) => {
-      // Store original text
+      // Store original text if not already stored
       if (!element.dataset.value) {
         element.dataset.value = element.innerText;
       }
 
+      // If this is the specific text "I build things for the web.", trigger scramble immediately on page load
+      if (element.innerText === 'I build things for the web.') {
+        handleScramble(element);
+      }
+
+      // Trigger scramble effect on hover for all elements
       const mouseOverHandler = () => handleScramble(element);
-      handlers.set(element, mouseOverHandler);
-
       element.addEventListener('mouseover', mouseOverHandler);
-    });
 
-    // Cleanup
-    return () => {
-      elements.forEach((element) => {
-        const handler = handlers.get(element);
-        if (handler) {
-          element.removeEventListener('mouseover', handler);
-        }
-        // Clear any running intervals
+      // Cleanup
+      return () => {
+        element.removeEventListener('mouseover', mouseOverHandler);
         if (element.dataset.interval) {
           clearInterval(Number(element.dataset.interval));
         }
-      });
-    };
+      };
+    });
   }, [handleScramble]);
 };
