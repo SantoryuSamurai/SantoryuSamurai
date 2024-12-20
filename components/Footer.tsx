@@ -1,29 +1,35 @@
 import siteMetadata from 'content/siteMetadata';
 import Link from 'next/link';
-// import { Suspense } from 'react';
 import { AiFillLinkedin } from 'react-icons/ai';
 import { FaGithub } from 'react-icons/fa';
-// import { FaXTwitter } from 'react-icons/fa6';
 import SectionContainer from './SectionContainer';
-// import NowPlaying from './Spotify/NowPlaying';
 
 export default function Footer() {
   return (
     <SectionContainer>
       <footer>
         <div className="mb-0 flex flex-col justify-start space-y-1.5 space-x-0 py-10 text-gray-500 dark:text-gray-400">
-          {/* <Suspense fallback="loading...">
-            <NowPlaying />
-          </Suspense> */}
           <div className="flex flex-col items-center space-y-2 text-sm sm:flex-row sm:justify-between sm:text-base">
-            <ul className="flex space-x-2">
+            {/* Site title, copyright, and social links in one line */}
+            <ul className="flex space-x-2 w-full justify-center sm:justify-between items-center">
               <li>{`© ${new Date().getFullYear()}`}</li>
               <li>{` • `}</li>
               <li>
                 <Link href="/">{siteMetadata.title}</Link>
               </li>
-            </ul>
-            <ul className="flex cursor-pointer items-center space-x-5">
+              {/* Credits in the same row, centered */}
+              <li className="flex-1 text-center">
+                Credits to{' '}
+                <a
+                  href="https://github.com/Evavic44/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="horizontal-underline"
+                >
+                  Evavic44
+                </a>
+              </li>
+              {/* Social Media Links */}
               <li>
                 <a
                   href={siteMetadata.linkedin}
@@ -39,31 +45,6 @@ export default function Footer() {
                   <FaGithub className="sm:text-lg" />
                 </a>
               </li>
-              {/* <li>
-                <a
-                  href={siteMetadata.twitter}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="twitter"
-                >
-                  <FaXTwitter className="sm:text-lg" />
-                </a>
-              </li>
-              <li>
-                <a
-                  href={siteMetadata.spotify}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="spotify"
-                >
-                  <FaSpotify className="sm:text-lg" />
-                </a>
-              </li>
-              <li>
-                <a href={siteMetadata.steam} target="_blank" rel="noreferrer" aria-label="steam">
-                  <FaSteam className="sm:text-lg" />
-                </a>
-              </li> */}
             </ul>
           </div>
         </div>
