@@ -6,7 +6,7 @@ export const projects: Project[] = [
     src: 'smart-wardrobe.png',
     color: '#ffedd5',
     url: 'https://smart-wardrobe-legit.vercel.app/',
-    role: 'Fullstack Developer',
+    role: 'Frontend Developer',
   },
   {
     title: 'PriceWise',

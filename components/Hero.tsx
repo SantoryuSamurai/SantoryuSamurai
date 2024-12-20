@@ -6,6 +6,7 @@ import { ReactElement, useContext, useEffect, useRef } from 'react';
 import { HiOutlineArrowNarrowDown } from 'react-icons/hi';
 import { ScrollContext } from './Providers/ScrollProvider';
 import { renderCanvas } from './renderCanvas';
+import ScrambleText from '@/components/ScrambleText';
 
 export default function Hero(): ReactElement {
   const ref = useRef<HTMLHeadingElement>(null);
@@ -35,13 +36,13 @@ export default function Hero(): ReactElement {
                 Tejal S
               </h1>
               <h2 className="text-3xl font-medium opacity-80 sm:text-6xl md:text-6xl xl:text-7xl">
-                I build things for the web.
+                <ScrambleText> I build things for the web. </ScrambleText>
               </h2>
               <Link
                 href="/about"
-                className="underline-magical text-md w-max cursor-pointer sm:text-lg md:text-xl xl:text-2xl"
+                className="horizontal-fill text-md w-max cursor-pointer sm:text-lg md:text-xl xl:text-2xl underline decoration-[#de1d8d] decoration-4"
               >
-                Read more about me &rarr;
+                <ScrambleText> Read more about me </ScrambleText>&rarr;
               </Link>
             </div>
             <motion.div

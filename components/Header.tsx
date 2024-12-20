@@ -8,6 +8,7 @@ import CommandPalette from './CommandPalette/CommandPalette';
 import MobileNav from './MobileNav';
 import SectionContainer from './SectionContainer';
 import ThemeSwitch from './ThemeSwitch';
+// import ScrambleText from '@/components/ScrambleText';
 
 export default function Header() {
   const pathName = usePathname();
@@ -46,6 +47,7 @@ export default function Header() {
                   >
                     <span className="font-semibold tracking-wide text-gray-900 dark:text-gray-100">
                       {title}
+                      {/* <ScrambleText>{title}</ScrambleText> */}
                     </span>
                   </Link>
                 );

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { AiFillLinkedin } from 'react-icons/ai';
 import { FaGithub } from 'react-icons/fa';
 import SectionContainer from './SectionContainer';
+import ScrambleText from '@/components/ScrambleText';
 
 export default function Footer() {
   return (
@@ -15,7 +16,9 @@ export default function Footer() {
               <li>{`© ${new Date().getFullYear()}`}</li>
               <li>{` • `}</li>
               <li>
-                <Link href="/">{siteMetadata.title}</Link>
+                <Link href="/">
+                  <ScrambleText>{siteMetadata.title}</ScrambleText>
+                </Link>
               </li>
               {/* Credits in the same row, centered */}
               <li className="flex-1 text-center">
@@ -26,7 +29,7 @@ export default function Footer() {
                   rel="noreferrer"
                   className="horizontal-underline"
                 >
-                  Evavic44
+                  <ScrambleText>Evavic44</ScrambleText>
                 </a>
               </li>
               {/* Social Media Links */}

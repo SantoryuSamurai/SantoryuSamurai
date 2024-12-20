@@ -1,4 +1,7 @@
+'use client';
+
 import siteMetadata from 'content/siteMetadata';
+// import ScrambleText from '../ScrambleText';
 
 export default function Contact() {
   return (
